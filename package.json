@@ -1,0 +1,40 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/background/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frlp7000/universal-video-downloader.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/frlp7000/universal-video-downloader/issues"
+  },
+  "homepage": "https://github.com/frlp7000/universal-video-downloader#readme",
+  "devDependencies": {
+    "@types/chrome": "^0.1.24",
+    "@typescript-eslint/eslint-plugin": "^8.46.2",
+    "@typescript-eslint/parser": "^8.46.2",
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.38.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "jsdom": "^27.0.1",
+    "prettier": "^3.6.2",
+    "rollup": "^4.52.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vite-plugin-static-copy": "^3.1.4",
+    "vitest": "^4.0.3"
+  }
+}
